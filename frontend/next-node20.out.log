@@ -1,0 +1,13 @@
+   ▲ Next.js 14.1.0
+   - Local:        http://localhost:3003
+   - Environments: .env.local
+   - Experiments (use at your own risk):
+     · typedRoutes
+
+ ✓ Ready in 6.5s
+ ○ Compiling /not-found ...
+ ✓ Compiled /not-found in 12.9s (1379 modules)
+ ○ Compiling /login ...
+ ✓ Compiled /login in 6s (1364 modules)
+ ✓ Compiled in 1397ms (1375 modules)
+[?25h

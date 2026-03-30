@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/c/Users/yenif/OneDrive/Documentos/proyectos/multisaas/agentcrm/frontend/.env.example:*)",
+      "Bash(/c/Users/yenif/OneDrive/Documentos/proyectos/multisaas/agentcrm/DEMO_GUIDE.md:*)",
+      "Bash(/c/Users/yenif/OneDrive/Documentos/proyectos/multisaas/agentcrm/FINAL_STATUS.md:*)",
+      "Bash(ls -la /c/Users/yenif/OneDrive/Documentos/proyectos/multisaas/agentcrm/backend/.env*)",
+      "Bash(ls -la /c/Users/yenif/OneDrive/Documentos/proyectos/multisaas/agentcrm/frontend/.env*)",
+      "Read(//c/Users/yenif/OneDrive/Documentos/proyectos/multisaas/agentcrm/**)",
+      "Read(//c/Users/yenif/OneDrive/Documentos/proyectos/multisaas/**)",
+      "Bash(echo 'psql not in PATH' echo echo '=== Check services ===' sc query postgresql*)",
+      "Bash(python -m venv .venv)",
+      "Bash(__NEW_LINE_b1ee5c31fa052cdc__ echo:*)",
+      "Bash(.venv/Scripts/python.exe -m pip install --upgrade pip --quiet)",
+      "Bash(cd \"C:/Users/yenif/OneDrive/Documentos/proyectos/multisaas/agentcrm/backend\" echo \"=== Installing backend dependencies ===\" .venv/Scripts/pip.exe install -r requirements.txt --quiet)",
+      "Bash(.venv/Scripts/python.exe -c \"from langchain_openai import ChatOpenAI; from langchain.schema import HumanMessage, SystemMessage; print\\(''langchain OK''\\)\")",
+      "Bash(.venv/Scripts/python.exe -c \"from langchain_openai import ChatOpenAI; from langchain_core.messages import HumanMessage, SystemMessage; print\\(''langchain OK''\\)\")",
+      "Bash(.venv/Scripts/python.exe -c \":*)",
+      "Bash(.venv/Scripts/python.exe -m alembic upgrade head)",
+      "Bash(.venv/Scripts/python.exe scripts/seed_all.py)",
+      "Bash(.venv/Scripts/pip.exe install:*)",
+      "Bash(npm install:*)"
+    ]
+  }
+}

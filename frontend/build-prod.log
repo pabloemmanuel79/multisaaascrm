@@ -1,0 +1,38 @@
+npm warn exec The following packages were not found and will be installed: npm@10.9.8, node@20.20.2
+
+> agentcrm-frontend@0.1.0 build
+> npm run styles:build && next build
+
+
+> agentcrm-frontend@0.1.0 styles:build
+> tailwindcss -i ./app/globals.css -o ./app/tailwind.generated.css
+
+
+Rebuilding...
+
+Done in 3030ms.
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+   ▲ Next.js 14.1.0
+   - Environments: .env.local
+   - Experiments (use at your own risk):
+     · typedRoutes
+
+
+> Build error occurred
+Error: ENOENT: no such file or directory, open 'c:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\package.json'
+    at async open (node:internal/fs/promises:637:25)
+    at async Object.writeFile (node:internal/fs/promises:1219:14)
+    at async writeFileUtf8 (c:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\index.js:182:5)
+    at async c:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\index.js:694:13
+    at async Span.traceAsyncFn (c:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\trace\trace.js:151:20)
+    at async build (c:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\index.js:374:9)
+    at async main (c:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\bin\next:155:5) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'c:\\Users\\yenif\\OneDrive\\Documentos\\proyectos\\multisaas\\agentcrm\\frontend\\.next\\package.json'
+}

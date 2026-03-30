@@ -1,0 +1,165 @@
+
+> agentcrm-frontend@0.1.0 dev
+> concurrently -k -n STYLES,NEXT "npm:styles:watch" "next dev" --port 3000
+
+[STYLES] 
+[STYLES] > agentcrm-frontend@0.1.0 styles:watch
+[STYLES] > tailwindcss -i ./app/globals.css -o ./app/tailwind.generated.css --watch
+[STYLES] 
+[NEXT]    ▲ Next.js 14.1.0
+[NEXT]    - Local:        http://localhost:3000
+[NEXT]    - Environments: .env.local
+[NEXT]    - Experiments (use at your own risk):
+[NEXT]      · typedRoutes
+[NEXT] 
+[STYLES] 
+[STYLES] Rebuilding...
+[STYLES] 
+[STYLES] Done in 1090ms.
+[NEXT]  ✓ Ready in 7.9s
+[NEXT]  ○ Compiling /middleware ...
+[NEXT]  ✓ Compiled /middleware in 2.6s (64 modules)
+[NEXT]  ○ Compiling /login ...
+[NEXT]  ✓ Compiled /login in 17.7s (1384 modules)
+[NEXT] 
+[NEXT]  ⚠ metadata.metadataBase is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+[NEXT]  ○ Compiling /not-found ...
+[NEXT]  ✓ Compiled /not-found in 2.5s (1364 modules)
+[NEXT] 
+[NEXT]  ⚠ metadata.metadataBase is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+[STYLES] 
+[STYLES] Rebuilding...
+[STYLES] 
+[STYLES] Done in 324ms.
+[NEXT]  ✓ Compiled in 1743ms (1361 modules)
+[NEXT]  ⚠ Fast Refresh had to perform a full reload when components\shared\providers.tsx, app\tailwind.generated.css changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[NEXT] 
+[NEXT]  ⚠ metadata.metadataBase is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+[NEXT]  ○ Compiling /dashboard ...
+[NEXT]  ✓ Compiled /dashboard in 16s (2503 modules)
+[NEXT] 
+[NEXT]  ⚠ metadata.metadataBase is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+[NEXT]  ○ Compiling /contacts ...
+[NEXT]  ✓ Compiled /contacts in 3.5s (2605 modules)
+[NEXT] 
+[NEXT]  ⚠ metadata.metadataBase is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+[NEXT]  ○ Compiling /pipeline ...
+[NEXT]  ✓ Compiled /conversations in 7.3s (2721 modules)
+[NEXT] 
+[NEXT]  ⚠ metadata.metadataBase is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+[NEXT]  ○ Compiling /not-found ...
+[NEXT]  ✓ Compiled /not-found in 1734ms (1361 modules)
+[NEXT] 
+[NEXT]  ⚠ metadata.metadataBase is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+[NEXT]  ○ Compiling /agents ...
+[NEXT]  ✓ Compiled /settings in 36.8s (2764 modules)
+[NEXT] 
+[NEXT]  ⚠ metadata.metadataBase is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+[NEXT]  ○ Compiling /contacts ...
+[NEXT]  ✓ Compiled /contacts in 5.2s (1358 modules)
+[NEXT] 
+[NEXT]  ⚠ metadata.metadataBase is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+[NEXT]  ○ Compiling /agents ...
+[NEXT]  ✓ Compiled /agents in 2.9s (1371 modules)
+[NEXT] 
+[NEXT]  ⚠ metadata.metadataBase is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+[NEXT]  ✓ Compiled in 19.6s (2775 modules)
+[STYLES] 
+[STYLES] Rebuilding...
+[STYLES] 
+[STYLES] Done in 793ms.
+[NEXT]  ✓ Compiled in 8.1s (2775 modules)
+[STYLES] 
+[STYLES] Rebuilding...
+[STYLES] 
+[STYLES] Done in 1064ms.
+[NEXT]  ✓ Compiled in 5.7s (2762 modules)
+[STYLES] 
+[STYLES] Rebuilding...
+[STYLES] 
+[STYLES] Done in 939ms.
+[NEXT]  ✓ Compiled in 4.5s (2762 modules)
+[STYLES] 
+[STYLES] Rebuilding...
+[STYLES] 
+[STYLES] Done in 838ms.
+[STYLES] 
+[STYLES] Rebuilding...
+[STYLES] 
+[STYLES] Done in 126ms.
+[NEXT]  ✓ Compiled in 10.2s (2762 modules)
+[STYLES] 
+[STYLES] Rebuilding...
+[STYLES] 
+[STYLES] Done in 167ms.
+[NEXT]  ✓ Compiled in 1194ms (2762 modules)
+[NEXT]  ○ Compiling /not-found ...
+[NEXT]  ✓ Compiled /not-found in 3.2s (1361 modules)
+[NEXT]  ○ Compiling /_error ...
+[NEXT]  ✓ Compiled /_error in 5.5s (2935 modules)
+[NEXT]  ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[NEXT]  ○ Compiling /agents ...
+[NEXT]  ✓ Compiled /agents in 3s (1414 modules)
+[NEXT] 
+[NEXT]  ⚠ metadata.metadataBase is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+[NEXT] <w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat 'C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\app\(dashboard)\settings\page.js'
+[NEXT] <w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/date-fns' in C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server for build dependencies doesn't lead to expected result 'C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\vendor-chunks\date-fns.js', but to 'Error: Can't resolve './vendor-chunks/date-fns' in 'C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server'' instead. Resolving dependencies are ignored for this path.
+[NEXT] <w>  at resolve commonjs file ./vendor-chunks/date-fns (expected C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\vendor-chunks\date-fns.js)
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\webpack-runtime.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\webpack-runtime.js
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\app\not-found.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\app\not-found.js
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\server\require.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\server\require.js
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\export\worker.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\export\worker.js
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\worker.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\worker.js
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+[NEXT] <w>  at resolve commonjs C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+[NEXT] <w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/@hookform' in C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server for build dependencies doesn't lead to expected result 'C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\vendor-chunks\@hookform.js', but to 'Error: Can't resolve './vendor-chunks/@hookform' in 'C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server'' instead. Resolving dependencies are ignored for this path.
+[NEXT] <w>  at resolve commonjs file ./vendor-chunks/@hookform (expected C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\vendor-chunks\@hookform.js)
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\webpack-runtime.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\webpack-runtime.js
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\app\not-found.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\app\not-found.js
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\server\require.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\server\require.js
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\export\worker.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\export\worker.js
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\worker.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\worker.js
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+[NEXT] <w>  at resolve commonjs C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+[NEXT] <w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/(dashboard)/settings/page' in C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\server for build dependencies doesn't lead to expected result 'C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\app\(dashboard)\settings\page.js', but to 'Error: Can't resolve '../../../../.next/server/app/(dashboard)/settings/page' in 'C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\server'' instead. Resolving dependencies are ignored for this path.
+[NEXT] <w>  at resolve commonjs file ../../../../.next/server/app/(dashboard)/settings/page (expected C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\app\(dashboard)\settings\page.js)
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\server\require.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\server\require.js
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\export\worker.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\export\worker.js
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\worker.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\worker.js
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+[NEXT] <w>  at resolve commonjs C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+[NEXT] <w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/react-hook-form' in C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server for build dependencies doesn't lead to expected result 'C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\vendor-chunks\react-hook-form.js', but to 'Error: Can't resolve './vendor-chunks/react-hook-form' in 'C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server'' instead. Resolving dependencies are ignored for this path.
+[NEXT] <w>  at resolve commonjs file ./vendor-chunks/react-hook-form (expected C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\vendor-chunks\react-hook-form.js)
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\webpack-runtime.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\webpack-runtime.js
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\app\not-found.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\.next\server\app\not-found.js
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\server\require.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\server\require.js
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\export\worker.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\export\worker.js
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\worker.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\worker.js
+[NEXT] <w>  at file dependencies C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+[NEXT] <w>  at file C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+[NEXT] <w>  at resolve commonjs C:\Users\yenif\OneDrive\Documentos\proyectos\multisaas\agentcrm\frontend\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+[NEXT] [?25h
+[NEXT] next dev exited with code 0
+--> Sending SIGTERM to other processes..
+[STYLES] npm run styles:watch exited with code 1

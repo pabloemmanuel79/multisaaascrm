@@ -1,0 +1,15 @@
+npm warn exec The following package was not found and will be installed: node@20.20.2
+
+ ⚠ metadata.metadataBase is not set for resolving social open graph or twitter images, using "http://localhost:3003". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+
+ ⚠ metadata.metadataBase is not set for resolving social open graph or twitter images, using "http://localhost:3003". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ ⨯ ./app/layout.tsx:3:0
+Module not found: Can't resolve './tailwind.generated.css'
+[0m [90m 1 |[39m [36mimport[39m type { [33mMetadata[39m[33m,[39m [33mViewport[39m } [36mfrom[39m [32m"next"[39m[33m;[39m[0m
+[0m [90m 2 |[39m [36mimport[39m { [33mInter[39m } [36mfrom[39m [32m"next/font/google"[39m[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m [32m"./tailwind.generated.css"[39m[33m;[39m[0m
+[0m [90m 4 |[39m [36mimport[39m { [33mProviders[39m } [36mfrom[39m [32m"@/components/shared/providers"[39m[33m;[39m[0m
+[0m [90m 5 |[39m[0m
+[0m [90m 6 |[39m [36mconst[39m inter [33m=[39m [33mInter[39m({ subsets[33m:[39m [[32m"latin"[39m] })[33m;[39m[0m
+
+https://nextjs.org/docs/messages/module-not-found
